@@ -1,0 +1,321 @@
+Label,Brand,Name,Rank,Ingredients,Combination,Dry,Normal,Oily,Sensitive,Year,Price,Value_Price,Number_of_Reviews,Size
+5.0,HerbAlchemy,HerbAlchemy Toner #960,271,"Tea Tree, Lactic Acid, Niacinamide, Ferulic Acid, Centella Asiatica",0,0,0,0,0,2019,1332.65,1590.24,626,150 ml
+5.0,VitalBeauty,VitalBeauty Serum #266,274,"Ferulic Acid, Peptides, Salicylic Acid, Ceramides, Zinc, Aloe Vera",1,0,1,1,1,2020,1914.33,2237.37,376,200 ml
+5.0,PureSkin,PureSkin Essence #891,410,"Hyaluronic Acid, Ceramides, Salicylic Acid",1,0,0,0,1,2024,1513.52,1268.58,693,100 ml
+5.0,DermaCare,DermaCare Toner #971,214,"Centella Asiatica, Vitamin E, Tea Tree, Retinol, Salicylic Acid",0,1,0,0,1,2023,1931.93,1962.71,724,75 ml
+5.0,PureSkin,PureSkin Moisturizer #656,62,"Hyaluronic Acid, Lactic Acid, Ceramides",0,0,1,0,1,2024,2845.86,2644.6,777,15 ml
+5.0,GlowLabs,GlowLabs Moisturizer #663,268,"Azelaic Acid, Peptides, Retinol, Green Tea",0,1,0,1,1,2017,2266.18,2146.33,681,50 ml
+5.0,GlowLabs,GlowLabs Serum #223,187,"Centella Asiatica, Ceramides, Peptides, Aloe Vera, Salicylic Acid, Squalane, Azelaic Acid",1,0,1,1,0,2017,953.0,797.89,111,50 ml
+5.0,DermaCare,DermaCare Cleanser #503,152,"Peptides, Niacinamide, Zinc",1,0,1,0,0,2020,1289.47,1415.41,208,200 ml
+5.0,DermaCare,DermaCare Cream #474,22,"Tea Tree, Salicylic Acid, Kojic Acid, Zinc, Peptides, Glycolic Acid, Green Tea",0,1,1,1,0,2021,1845.19,2199.71,356,200 ml
+5.0,HerbAlchemy,HerbAlchemy Serum #355,323,"Ceramides, Retinol, Azelaic Acid, Ferulic Acid",1,0,0,0,0,2023,1654.09,1851.46,666,200 ml
+5.0,DermaCare,DermaCare Toner #453,322,"Vitamin C, Green Tea, Hyaluronic Acid, Panthenol, Tea Tree",1,0,0,1,1,2019,2447.0,2222.69,241,100 ml
+5.0,FreshLeaf,FreshLeaf Essence #929,279,"Peptides, Azelaic Acid, Retinol",1,0,0,0,0,2017,1140.82,1359.63,539,75 ml
+5.0,GlowLabs,GlowLabs Cream #833,357,"Salicylic Acid, Glycolic Acid, Centella Asiatica, Aloe Vera",1,0,1,0,0,2021,1990.04,2245.1,171,100 ml
+5.0,PureSkin,PureSkin Essence #598,242,"Azelaic Acid, Squalane, Centella Asiatica, Green Tea, Salicylic Acid",1,1,1,0,0,2023,1867.47,2141.7,93,150 ml
+5.0,HerbAlchemy,HerbAlchemy Serum #966,361,"Aloe Vera, Peptides, Niacinamide",1,1,1,1,0,2023,2989.01,2458.01,464,50 ml
+5.0,PureSkin,PureSkin Toner #108,74,"Panthenol, Kojic Acid, Niacinamide, Retinol",1,0,1,1,0,2019,2398.3,2454.32,571,150 ml
+5.0,DermaCare,DermaCare Essence #752,242,"Squalane, Lactic Acid, Peptides, Retinol, Hyaluronic Acid, Ceramides",1,0,0,1,1,2020,1795.41,2132.44,855,120 ml
+5.0,GlowLabs,GlowLabs Essence #665,374,"Ferulic Acid, Vitamin C, Niacinamide, Green Tea, Glycolic Acid",0,0,0,0,0,2019,2520.85,2974.4,548,30 ml
+5.0,FreshLeaf,FreshLeaf Cream #341,251,"Retinol, Vitamin E, Lactic Acid, Green Tea, Glycolic Acid, Vitamin C, Centella Asiatica",1,0,1,1,0,2021,2850.87,3249.59,337,120 ml
+5.0,GlowLabs,GlowLabs Cleanser #784,205,"Green Tea, Ceramides, Panthenol, Retinol, Aloe Vera, Zinc",1,0,1,1,0,2023,2338.87,2451.43,207,120 ml
+5.0,PureSkin,PureSkin Cream #405,98,"Aloe Vera, Zinc, Panthenol, Lactic Acid",0,0,1,0,0,2019,1750.61,1722.68,47,200 ml
+5.0,LuxeSkin,LuxeSkin Toner #459,388,"Ferulic Acid, Glycolic Acid, Green Tea",1,1,0,1,0,2024,2658.66,3106.25,377,15 ml
+5.0,LuxeSkin,LuxeSkin Serum #966,253,"Retinol, Ferulic Acid, Niacinamide, Ceramides, Centella Asiatica, Salicylic Acid",0,0,0,0,0,2023,1169.61,1034.62,245,15 ml
+5.0,SilkEssence,SilkEssence Serum #679,394,"Panthenol, Glycolic Acid, Green Tea, Aloe Vera, Azelaic Acid",0,1,1,0,0,2022,1286.46,1280.19,559,150 ml
+5.0,AquaDerma,AquaDerma Cream #980,94,"Glycolic Acid, Panthenol, Green Tea, Tea Tree, Niacinamide",0,1,0,1,0,2020,1165.73,1209.51,250,100 ml
+73.33,HerbAlchemy,HerbAlchemy Moisturizer #271,386,"Centella Asiatica, Green Tea, Retinol, Ferulic Acid, Lactic Acid, Squalane, Peptides",1,1,0,0,1,2022,429.86,478.26,506,75 ml
+5.0,DermaCare,DermaCare Essence #264,5,"Squalane, Lactic Acid, Ferulic Acid, Ceramides, Azelaic Acid",0,0,1,1,0,2022,1198.6,1309.14,223,150 ml
+5.0,GlowLabs,GlowLabs Toner #577,231,"Centella Asiatica, Squalane, Zinc, Vitamin E, Tea Tree",0,1,1,0,0,2020,2250.08,2448.12,677,75 ml
+5.0,FreshLeaf,FreshLeaf Cleanser #382,69,"Ceramides, Tea Tree, Green Tea, Azelaic Acid, Vitamin C, Retinol",0,1,1,0,0,2019,2288.4,2686.0,381,120 ml
+5.0,VitalBeauty,VitalBeauty Essence #445,110,"Aloe Vera, Glycolic Acid, Salicylic Acid, Kojic Acid, Vitamin C, Panthenol",1,0,0,1,0,2019,970.21,1000.34,607,50 ml
+5.0,AquaDerma,AquaDerma Moisturizer #255,370,"Aloe Vera, Hyaluronic Acid, Squalane, Kojic Acid, Vitamin C, Zinc, Ceramides",0,0,0,0,0,2018,1093.92,1187.59,885,15 ml
+5.0,PureSkin,PureSkin Cream #777,435,"Tea Tree, Ferulic Acid, Zinc, Salicylic Acid, Aloe Vera, Ceramides",0,1,0,0,1,2019,2696.14,2757.32,572,200 ml
+5.0,LuxeSkin,LuxeSkin Cream #590,400,"Aloe Vera, Salicylic Acid, Lactic Acid, Centella Asiatica, Retinol, Tea Tree",1,1,0,1,0,2023,1023.77,1074.61,649,30 ml
+5.0,VitalBeauty,VitalBeauty Toner #966,342,"Centella Asiatica, Ceramides, Retinol, Aloe Vera, Squalane, Ferulic Acid",1,1,1,1,0,2020,1644.85,1360.07,386,75 ml
+5.0,HerbAlchemy,HerbAlchemy Essence #973,342,"Vitamin C, Aloe Vera, Squalane, Ferulic Acid, Azelaic Acid, Kojic Acid, Panthenol",0,0,1,0,1,2020,2241.42,2059.53,210,150 ml
+5.0,LuxeSkin,LuxeSkin Cream #505,69,"Peptides, Kojic Acid, Panthenol",1,0,0,1,1,2019,1034.79,1072.14,254,50 ml
+5.0,GlowLabs,GlowLabs Essence #116,330,"Peptides, Retinol, Ferulic Acid",1,1,0,1,1,2023,1800.68,1781.38,253,150 ml
+5.0,RadiantCo,RadiantCo Cleanser #787,328,"Zinc, Azelaic Acid, Tea Tree, Salicylic Acid",0,1,1,1,0,2023,1547.25,1850.72,528,50 ml
+46.04,HerbAlchemy,HerbAlchemy Cream #128,446,"Kojic Acid, Vitamin E, Aloe Vera",0,0,0,0,1,2025,595.56,569.75,270,75 ml
+5.0,AquaDerma,AquaDerma Cream #443,11,"Azelaic Acid, Green Tea, Squalane, Centella Asiatica, Lactic Acid, Ferulic Acid, Niacinamide",0,1,1,1,1,2019,2347.24,2531.29,468,120 ml
+53.22,LuxeSkin,LuxeSkin Essence #188,329,"Salicylic Acid, Glycolic Acid, Ferulic Acid, Peptides, Niacinamide, Squalane",1,0,0,0,1,2018,518.82,460.75,296,15 ml
+5.0,PureSkin,PureSkin Essence #323,318,"Lactic Acid, Glycolic Acid, Squalane, Ceramides, Tea Tree, Centella Asiatica, Retinol",1,1,1,1,1,2023,2680.42,3175.03,608,30 ml
+56.93,FreshLeaf,FreshLeaf Cleanser #536,158,"Salicylic Acid, Vitamin C, Peptides, Ceramides",0,0,0,0,1,2021,576.78,677.65,310,50 ml
+5.0,GlowLabs,GlowLabs Toner #500,394,"Tea Tree, Azelaic Acid, Ceramides",0,0,1,0,1,2023,2529.99,2325.94,492,75 ml
+5.0,AquaDerma,AquaDerma Cleanser #638,195,"Glycolic Acid, Kojic Acid, Peptides",1,1,1,0,0,2025,2645.28,2937.95,513,75 ml
+5.0,HerbAlchemy,HerbAlchemy Cleanser #448,448,"Peptides, Panthenol, Hyaluronic Acid, Azelaic Acid, Ceramides, Aloe Vera",0,1,0,0,1,2018,1595.83,1659.68,604,15 ml
+5.0,AquaDerma,AquaDerma Serum #491,267,"Zinc, Vitamin C, Ceramides, Glycolic Acid, Peptides",1,0,1,0,0,2022,1832.36,1971.23,285,150 ml
+40.02,GlowLabs,GlowLabs Cleanser #416,451,"Green Tea, Niacinamide, Azelaic Acid, Ceramides, Vitamin C",1,0,1,0,0,2025,742.8,724.56,530,75 ml
+5.0,RadiantCo,RadiantCo Essence #342,122,"Azelaic Acid, Tea Tree, Ferulic Acid, Lactic Acid, Niacinamide",0,1,0,0,0,2017,2644.34,2884.62,303,75 ml
+5.0,SilkEssence,SilkEssence Toner #251,50,"Peptides, Niacinamide, Vitamin E",0,1,0,1,0,2023,2007.86,1905.74,0,120 ml
+5.0,RadiantCo,RadiantCo Cream #601,316,"Peptides, Zinc, Panthenol, Azelaic Acid, Retinol, Ferulic Acid, Vitamin E",0,0,0,0,0,2025,1463.4,1316.3,700,200 ml
+5.0,AquaDerma,AquaDerma Toner #383,121,"Tea Tree, Glycolic Acid, Azelaic Acid, Vitamin C, Green Tea",0,1,0,0,0,2017,1669.53,1363.39,427,15 ml
+5.0,HerbAlchemy,HerbAlchemy Cleanser #277,407,"Lactic Acid, Retinol, Vitamin C, Aloe Vera, Ferulic Acid, Tea Tree",1,1,0,1,1,2024,2375.0,2007.46,523,120 ml
+5.0,VitalBeauty,VitalBeauty Essence #460,90,"Azelaic Acid, Glycolic Acid, Vitamin C, Vitamin E, Peptides, Ferulic Acid",1,1,0,1,0,2022,2052.5,1911.6,667,150 ml
+5.0,VitalBeauty,VitalBeauty Cleanser #927,93,"Glycolic Acid, Zinc, Retinol",1,1,0,0,0,2020,1941.34,2147.04,518,50 ml
+5.0,VitalBeauty,VitalBeauty Cleanser #435,303,"Niacinamide, Kojic Acid, Vitamin E, Glycolic Acid, Tea Tree, Centella Asiatica, Green Tea",0,1,1,0,0,2025,1710.7,1452.88,465,150 ml
+5.0,HerbAlchemy,HerbAlchemy Serum #544,298,"Azelaic Acid, Vitamin C, Squalane, Hyaluronic Acid, Lactic Acid, Ferulic Acid",1,0,1,1,0,2021,1115.56,1219.07,487,15 ml
+5.0,PureSkin,PureSkin Cleanser #775,458,"Peptides, Green Tea, Panthenol",0,1,0,0,0,2023,2176.89,2093.58,735,15 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #401,19,"Hyaluronic Acid, Aloe Vera, Lactic Acid, Panthenol, Kojic Acid, Ferulic Acid",1,1,0,1,0,2024,2057.37,2084.49,165,120 ml
+5.0,PureSkin,PureSkin Toner #869,102,"Salicylic Acid, Ferulic Acid, Panthenol",0,0,1,0,1,2024,1757.88,1998.39,863,30 ml
+5.0,LuxeSkin,LuxeSkin Serum #883,460,"Aloe Vera, Azelaic Acid, Peptides, Kojic Acid, Salicylic Acid, Vitamin C",1,1,0,1,0,2021,1355.82,1356.44,577,100 ml
+5.0,DermaCare,DermaCare Cream #315,490,"Peptides, Ferulic Acid, Panthenol, Niacinamide, Vitamin E",0,0,1,0,1,2020,1656.93,1589.77,325,200 ml
+5.0,VitalBeauty,VitalBeauty Moisturizer #636,79,"Niacinamide, Azelaic Acid, Peptides, Lactic Acid, Ceramides, Vitamin E",0,0,1,1,0,2023,945.79,810.44,326,50 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #708,260,"Niacinamide, Peptides, Ferulic Acid, Vitamin C, Aloe Vera, Kojic Acid",0,0,0,1,1,2022,2902.32,2610.44,353,120 ml
+5.0,VitalBeauty,VitalBeauty Moisturizer #570,314,"Green Tea, Tea Tree, Glycolic Acid, Salicylic Acid, Vitamin E, Lactic Acid, Peptides",0,0,0,1,0,2025,1958.02,2239.63,498,15 ml
+71.01,RadiantCo,RadiantCo Serum #219,393,"Retinol, Tea Tree, Aloe Vera",0,1,0,1,0,2024,412.52,344.0,326,200 ml
+74.17,DermaCare,DermaCare Serum #744,148,"Niacinamide, Azelaic Acid, Lactic Acid, Panthenol, Hyaluronic Acid, Zinc, Salicylic Acid",1,1,1,0,1,2018,328.15,296.05,357,15 ml
+5.0,FreshLeaf,FreshLeaf Cream #866,370,"Green Tea, Glycolic Acid, Vitamin C, Panthenol",0,1,1,0,0,2019,2694.7,2851.86,572,150 ml
+5.0,HerbAlchemy,HerbAlchemy Serum #879,233,"Vitamin C, Niacinamide, Azelaic Acid, Hyaluronic Acid",1,0,1,0,0,2022,1764.04,1827.79,20,50 ml
+5.0,HerbAlchemy,HerbAlchemy Essence #129,295,"Green Tea, Aloe Vera, Tea Tree, Glycolic Acid, Salicylic Acid, Hyaluronic Acid",1,1,1,1,0,2025,1796.41,1440.89,243,30 ml
+5.0,VitalBeauty,VitalBeauty Serum #119,75,"Azelaic Acid, Niacinamide, Tea Tree, Aloe Vera, Glycolic Acid",0,0,0,0,0,2023,1598.63,1689.64,425,150 ml
+5.0,SilkEssence,SilkEssence Toner #987,254,"Aloe Vera, Niacinamide, Hyaluronic Acid, Panthenol",1,0,0,0,1,2025,2819.41,2980.19,772,200 ml
+57.28,AquaDerma,AquaDerma Cream #223,75,"Tea Tree, Retinol, Squalane",0,0,0,1,1,2020,434.57,504.79,419,75 ml
+5.0,AquaDerma,AquaDerma Serum #281,174,"Ferulic Acid, Azelaic Acid, Tea Tree, Lactic Acid, Ceramides, Niacinamide",1,0,1,1,0,2018,1409.96,1323.86,449,150 ml
+5.0,HerbAlchemy,HerbAlchemy Essence #525,154,"Hyaluronic Acid, Tea Tree, Salicylic Acid, Squalane, Centella Asiatica, Retinol",0,0,0,1,0,2017,2947.4,2626.02,602,150 ml
+5.0,AquaDerma,AquaDerma Serum #628,98,"Kojic Acid, Panthenol, Centella Asiatica, Aloe Vera",0,1,0,0,0,2020,2343.23,2361.4,464,120 ml
+5.0,SilkEssence,SilkEssence Toner #881,411,"Glycolic Acid, Ceramides, Kojic Acid, Centella Asiatica, Aloe Vera, Azelaic Acid, Salicylic Acid",1,1,0,0,0,2025,1859.5,1959.6,310,200 ml
+5.0,LuxeSkin,LuxeSkin Moisturizer #653,316,"Ferulic Acid, Tea Tree, Green Tea, Lactic Acid, Ceramides, Peptides",0,1,0,1,1,2023,2911.24,2815.47,187,120 ml
+58.55,FreshLeaf,FreshLeaf Cleanser #346,128,"Glycolic Acid, Centella Asiatica, Kojic Acid, Zinc, Aloe Vera",1,1,0,0,1,2021,604.95,505.05,280,30 ml
+66.64,RadiantCo,RadiantCo Cleanser #437,314,"Vitamin E, Tea Tree, Kojic Acid, Glycolic Acid, Ferulic Acid",0,0,0,1,0,2021,389.61,359.06,502,75 ml
+31.23,GlowLabs,GlowLabs Serum #966,252,"Green Tea, Ferulic Acid, Centella Asiatica, Peptides, Vitamin C, Ceramides, Retinol",0,0,0,1,1,2023,644.13,697.64,568,100 ml
+5.0,HerbAlchemy,HerbAlchemy Cream #162,73,"Hyaluronic Acid, Aloe Vera, Azelaic Acid, Glycolic Acid, Vitamin C",0,1,0,1,1,2025,1192.1,1116.0,647,200 ml
+5.0,DermaCare,DermaCare Cleanser #675,494,"Salicylic Acid, Glycolic Acid, Peptides, Aloe Vera",0,0,1,1,1,2022,1939.14,2040.99,727,75 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #639,260,"Retinol, Ferulic Acid, Ceramides, Squalane, Green Tea, Kojic Acid",0,0,0,0,1,2017,1980.8,1956.83,142,15 ml
+5.0,AquaDerma,AquaDerma Serum #401,369,"Hyaluronic Acid, Vitamin C, Squalane, Retinol, Centella Asiatica",1,0,0,1,0,2017,1352.66,1477.02,468,100 ml
+5.0,GlowLabs,GlowLabs Essence #701,103,"Panthenol, Ferulic Acid, Vitamin C, Azelaic Acid, Peptides, Tea Tree",0,1,0,0,0,2023,1414.22,1496.87,561,100 ml
+5.0,FreshLeaf,FreshLeaf Cream #309,51,"Azelaic Acid, Squalane, Retinol",1,0,1,1,1,2022,2599.97,2500.03,416,120 ml
+5.0,FreshLeaf,FreshLeaf Cream #287,364,"Ceramides, Ferulic Acid, Kojic Acid, Green Tea",0,1,0,0,0,2018,2019.64,1890.87,369,15 ml
+5.0,GlowLabs,GlowLabs Cream #675,325,"Kojic Acid, Green Tea, Ferulic Acid, Panthenol",0,1,0,0,0,2021,1080.96,1253.95,539,75 ml
+5.0,PureSkin,PureSkin Toner #300,369,"Aloe Vera, Peptides, Green Tea, Glycolic Acid, Vitamin C, Vitamin E, Ferulic Acid",0,0,0,0,0,2021,2909.33,2976.48,592,200 ml
+36.96,DermaCare,DermaCare Essence #210,354,"Squalane, Azelaic Acid, Zinc, Niacinamide, Panthenol",1,0,1,1,1,2022,652.76,728.61,453,75 ml
+5.0,RadiantCo,RadiantCo Cream #623,70,"Hyaluronic Acid, Ceramides, Tea Tree",1,1,1,0,1,2020,2477.79,2454.48,195,150 ml
+5.0,AquaDerma,AquaDerma Cleanser #542,325,"Glycolic Acid, Retinol, Lactic Acid, Centella Asiatica, Zinc, Niacinamide, Panthenol",1,0,0,0,0,2021,2299.29,1970.81,560,200 ml
+61.99,RadiantCo,RadiantCo Serum #775,35,"Ferulic Acid, Niacinamide, Kojic Acid, Glycolic Acid",1,0,0,0,0,2022,435.61,361.19,78,75 ml
+5.0,PureSkin,PureSkin Cleanser #314,462,"Peptides, Hyaluronic Acid, Retinol, Azelaic Acid, Ferulic Acid",0,0,1,0,1,2018,2227.67,2515.07,447,150 ml
+27.49,SilkEssence,SilkEssence Essence #158,471,"Ceramides, Retinol, Azelaic Acid, Vitamin C",0,0,1,0,0,2017,650.81,667.73,441,30 ml
+61.11,DermaCare,DermaCare Essence #182,177,"Hyaluronic Acid, Retinol, Squalane, Kojic Acid, Salicylic Acid, Zinc",1,1,0,0,0,2021,430.1,406.03,400,15 ml
+5.0,DermaCare,DermaCare Moisturizer #867,462,"Aloe Vera, Kojic Acid, Green Tea, Panthenol, Niacinamide",1,0,0,1,1,2022,2041.05,1955.43,219,75 ml
+79.79,VitalBeauty,VitalBeauty Toner #334,227,"Kojic Acid, Panthenol, Glycolic Acid, Vitamin C, Tea Tree, Retinol, Niacinamide",0,0,1,0,0,2020,412.47,395.59,346,200 ml
+5.0,GlowLabs,GlowLabs Toner #797,460,"Lactic Acid, Centella Asiatica, Vitamin C, Zinc, Vitamin E",1,1,1,0,1,2017,1936.6,1774.81,305,200 ml
+41.67,DermaCare,DermaCare Essence #588,157,"Aloe Vera, Niacinamide, Salicylic Acid, Green Tea",0,1,1,1,1,2019,696.8,783.52,140,75 ml
+5.0,GlowLabs,GlowLabs Serum #786,52,"Peptides, Zinc, Panthenol, Glycolic Acid, Vitamin C, Centella Asiatica",1,1,0,0,1,2018,1776.52,1549.35,857,120 ml
+18.77,LuxeSkin,LuxeSkin Toner #592,235,"Green Tea, Glycolic Acid, Panthenol, Ceramides, Squalane, Vitamin E",0,0,1,0,0,2022,813.29,908.48,405,30 ml
+5.0,PureSkin,PureSkin Essence #461,8,"Vitamin C, Azelaic Acid, Lactic Acid, Peptides, Zinc, Green Tea",1,0,0,1,1,2022,1457.5,1183.0,819,30 ml
+35.37,SilkEssence,SilkEssence Serum #537,248,"Vitamin E, Zinc, Centella Asiatica, Salicylic Acid, Tea Tree",0,0,0,1,1,2020,574.87,576.24,318,100 ml
+5.0,SilkEssence,SilkEssence Essence #355,139,"Kojic Acid, Panthenol, Niacinamide, Salicylic Acid, Ferulic Acid",0,0,1,0,0,2020,1097.15,1263.7,219,50 ml
+5.0,LuxeSkin,LuxeSkin Essence #263,482,"Lactic Acid, Kojic Acid, Aloe Vera, Centella Asiatica, Squalane, Azelaic Acid, Salicylic Acid",0,0,1,0,0,2021,1120.64,999.8,643,100 ml
+12.4,HerbAlchemy,HerbAlchemy Moisturizer #405,30,"Lactic Acid, Hyaluronic Acid, Zinc, Centella Asiatica, Vitamin C, Niacinamide, Tea Tree",1,0,1,1,1,2022,1016.38,1057.67,610,100 ml
+5.0,VitalBeauty,VitalBeauty Cream #852,321,"Panthenol, Vitamin C, Kojic Acid",0,0,0,0,1,2021,2612.65,2822.89,491,150 ml
+5.0,GlowLabs,GlowLabs Serum #573,271,"Tea Tree, Salicylic Acid, Centella Asiatica, Ferulic Acid, Zinc, Ceramides",1,0,1,1,1,2019,2871.66,2557.76,437,150 ml
+25.74,SilkEssence,SilkEssence Toner #250,2,"Peptides, Panthenol, Tea Tree, Centella Asiatica, Salicylic Acid",0,0,1,0,1,2021,484.55,539.55,292,50 ml
+5.0,AquaDerma,AquaDerma Essence #990,450,"Peptides, Ferulic Acid, Centella Asiatica, Ceramides, Panthenol, Tea Tree",1,0,1,0,0,2021,812.5,839.21,419,150 ml
+5.0,DermaCare,DermaCare Moisturizer #197,345,"Centella Asiatica, Ferulic Acid, Vitamin E, Ceramides, Tea Tree",0,0,1,1,0,2025,2207.9,2305.05,175,75 ml
+5.0,PureSkin,PureSkin Essence #551,65,"Ceramides, Kojic Acid, Salicylic Acid, Vitamin C, Ferulic Acid",0,1,0,1,1,2017,1644.71,1804.46,545,100 ml
+5.0,RadiantCo,RadiantCo Toner #466,271,"Vitamin C, Salicylic Acid, Zinc, Kojic Acid, Squalane, Centella Asiatica",0,1,0,0,0,2017,2116.75,1762.11,499,50 ml
+5.0,LuxeSkin,LuxeSkin Cream #486,458,"Lactic Acid, Vitamin C, Hyaluronic Acid",1,0,1,1,1,2024,1494.87,1584.16,290,50 ml
+72.15,FreshLeaf,FreshLeaf Serum #304,260,"Ferulic Acid, Kojic Acid, Centella Asiatica, Peptides, Vitamin E, Azelaic Acid, Ceramides",1,1,1,1,0,2021,321.5,376.1,773,15 ml
+5.0,VitalBeauty,VitalBeauty Essence #418,378,"Hyaluronic Acid, Lactic Acid, Aloe Vera, Salicylic Acid, Vitamin C, Tea Tree",0,1,1,1,1,2019,1419.19,1142.88,326,150 ml
+14.72,SilkEssence,SilkEssence Essence #500,247,"Ferulic Acid, Aloe Vera, Vitamin E, Tea Tree, Retinol, Glycolic Acid, Azelaic Acid",0,0,0,0,0,2022,892.8,1057.02,604,150 ml
+5.0,GlowLabs,GlowLabs Cream #580,19,"Tea Tree, Centella Asiatica, Retinol, Aloe Vera, Lactic Acid",0,1,1,0,1,2019,851.65,854.31,340,15 ml
+5.0,RadiantCo,RadiantCo Cleanser #864,387,"Retinol, Lactic Acid, Hyaluronic Acid, Vitamin E, Panthenol, Ceramides, Peptides",1,0,0,0,1,2019,1058.38,934.74,394,150 ml
+5.0,RadiantCo,RadiantCo Toner #434,220,"Niacinamide, Squalane, Panthenol, Ceramides, Vitamin E, Glycolic Acid",0,1,1,1,0,2018,2086.55,2073.18,453,15 ml
+5.0,SilkEssence,SilkEssence Serum #349,314,"Retinol, Vitamin E, Ferulic Acid, Peptides, Green Tea, Niacinamide, Hyaluronic Acid",1,0,1,0,0,2022,1342.77,1390.31,477,30 ml
+5.0,FreshLeaf,FreshLeaf Toner #494,207,"Peptides, Zinc, Vitamin E",1,1,0,1,1,2023,2954.93,3293.81,547,15 ml
+5.0,LuxeSkin,LuxeSkin Serum #776,63,"Retinol, Niacinamide, Panthenol, Lactic Acid, Azelaic Acid, Ferulic Acid, Kojic Acid",1,0,0,1,0,2019,2993.6,2684.05,380,15 ml
+5.0,DermaCare,DermaCare Toner #558,187,"Squalane, Peptides, Panthenol, Ceramides, Zinc, Centella Asiatica, Lactic Acid",0,0,0,1,1,2018,2209.97,2112.05,499,200 ml
+5.0,PureSkin,PureSkin Toner #808,191,"Aloe Vera, Vitamin E, Squalane, Zinc, Panthenol",1,1,1,0,0,2023,1918.12,1672.1,320,150 ml
+5.0,GlowLabs,GlowLabs Essence #529,142,"Zinc, Ferulic Acid, Tea Tree, Lactic Acid",1,1,0,1,0,2022,2197.13,1816.17,432,75 ml
+32.55,SilkEssence,SilkEssence Cream #929,235,"Hyaluronic Acid, Centella Asiatica, Ferulic Acid, Salicylic Acid, Panthenol, Green Tea, Zinc",1,1,1,1,0,2018,491.79,434.9,364,120 ml
+34.5,LuxeSkin,LuxeSkin Moisturizer #663,271,"Green Tea, Ferulic Acid, Kojic Acid, Salicylic Acid, Niacinamide, Tea Tree, Hyaluronic Acid",0,0,1,0,0,2024,718.3,598.41,16,75 ml
+5.0,VitalBeauty,VitalBeauty Cream #365,424,"Vitamin C, Retinol, Zinc, Panthenol, Aloe Vera",1,1,0,0,0,2017,2365.93,2782.73,403,100 ml
+51.19,RadiantCo,RadiantCo Toner #527,38,"Green Tea, Squalane, Hyaluronic Acid, Centella Asiatica, Zinc",1,0,1,0,1,2022,655.46,748.46,446,50 ml
+14.74,AquaDerma,AquaDerma Moisturizer #819,406,"Tea Tree, Lactic Acid, Zinc, Hyaluronic Acid, Azelaic Acid, Kojic Acid, Glycolic Acid",0,0,1,1,0,2017,710.53,698.69,257,30 ml
+5.0,LuxeSkin,LuxeSkin Moisturizer #830,109,"Vitamin C, Vitamin E, Green Tea, Retinol, Lactic Acid",1,0,1,1,0,2017,1678.57,1755.87,404,150 ml
+5.0,VitalBeauty,VitalBeauty Toner #516,313,"Ceramides, Green Tea, Glycolic Acid, Ferulic Acid, Retinol, Salicylic Acid",0,0,1,1,0,2021,1827.61,2141.33,272,100 ml
+5.0,DermaCare,DermaCare Cream #811,233,"Kojic Acid, Peptides, Zinc",1,1,0,0,1,2020,2130.91,2167.58,237,50 ml
+5.0,FreshLeaf,FreshLeaf Toner #454,238,"Tea Tree, Aloe Vera, Ceramides, Glycolic Acid, Green Tea",0,1,0,0,0,2025,2328.18,2564.6,573,100 ml
+29.8,DermaCare,DermaCare Moisturizer #382,464,"Ferulic Acid, Azelaic Acid, Vitamin E",0,0,1,0,1,2017,615.69,660.55,555,200 ml
+72.2,RadiantCo,RadiantCo Moisturizer #169,113,"Tea Tree, Green Tea, Lactic Acid, Niacinamide, Panthenol",1,1,0,1,0,2024,548.85,567.53,464,30 ml
+5.0,GlowLabs,GlowLabs Toner #918,30,"Niacinamide, Ferulic Acid, Retinol, Vitamin C, Squalane",0,0,0,1,0,2025,1859.61,1754.88,485,120 ml
+15.48,DermaCare,DermaCare Essence #307,8,"Peptides, Aloe Vera, Tea Tree",0,0,1,1,0,2022,735.29,781.29,411,120 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #986,399,"Salicylic Acid, Hyaluronic Acid, Kojic Acid, Panthenol, Azelaic Acid",0,0,0,1,1,2020,1802.09,1462.68,419,30 ml
+75.38,DermaCare,DermaCare Cream #235,280,"Niacinamide, Aloe Vera, Retinol, Ceramides, Lactic Acid",1,0,1,1,0,2021,321.76,378.8,320,100 ml
+5.0,HerbAlchemy,HerbAlchemy Cream #387,106,"Hyaluronic Acid, Green Tea, Centella Asiatica, Lactic Acid",1,1,0,0,0,2023,1018.01,1217.67,414,150 ml
+5.0,GlowLabs,GlowLabs Moisturizer #212,251,"Lactic Acid, Vitamin C, Azelaic Acid",0,0,1,1,0,2019,934.48,1057.89,376,15 ml
+5.0,PureSkin,PureSkin Toner #220,298,"Ferulic Acid, Niacinamide, Centella Asiatica, Kojic Acid",1,1,0,0,0,2017,898.81,833.22,325,30 ml
+46.51,SilkEssence,SilkEssence Toner #729,349,"Salicylic Acid, Vitamin E, Niacinamide, Tea Tree, Ferulic Acid, Hyaluronic Acid",1,0,1,0,0,2018,453.04,368.71,713,100 ml
+62.88,AquaDerma,AquaDerma Essence #967,22,"Azelaic Acid, Ceramides, Green Tea, Vitamin E, Centella Asiatica, Hyaluronic Acid",1,0,0,1,0,2025,721.74,862.75,578,100 ml
+5.0,DermaCare,DermaCare Essence #387,322,"Salicylic Acid, Tea Tree, Lactic Acid, Ferulic Acid, Retinol",1,0,1,1,0,2021,2366.48,2132.7,580,75 ml
+5.0,DermaCare,DermaCare Moisturizer #894,369,"Retinol, Aloe Vera, Glycolic Acid, Vitamin C",0,1,1,0,1,2018,795.32,825.27,200,30 ml
+5.0,RadiantCo,RadiantCo Moisturizer #963,226,"Vitamin C, Kojic Acid, Centella Asiatica, Squalane, Green Tea, Azelaic Acid",1,0,1,0,0,2020,2976.92,3247.04,81,100 ml
+61.25,SilkEssence,SilkEssence Toner #629,294,"Green Tea, Squalane, Hyaluronic Acid, Ferulic Acid, Aloe Vera",0,0,1,1,0,2017,336.81,312.93,169,120 ml
+5.0,HerbAlchemy,HerbAlchemy Essence #350,212,"Peptides, Squalane, Lactic Acid, Green Tea, Kojic Acid",0,1,0,0,0,2017,1387.3,1483.03,169,50 ml
+34.22,GlowLabs,GlowLabs Cleanser #287,163,"Azelaic Acid, Niacinamide, Ferulic Acid, Hyaluronic Acid, Peptides, Ceramides, Vitamin E",0,0,1,0,0,2025,532.29,437.97,439,150 ml
+5.0,HerbAlchemy,HerbAlchemy Cream #878,154,"Centella Asiatica, Kojic Acid, Tea Tree, Ceramides",0,1,1,0,1,2021,1152.59,948.29,553,15 ml
+5.0,SilkEssence,SilkEssence Cream #359,75,"Ferulic Acid, Vitamin E, Squalane",0,0,0,0,1,2024,2961.67,2369.56,702,120 ml
+34.63,SilkEssence,SilkEssence Moisturizer #521,320,"Centella Asiatica, Vitamin C, Aloe Vera",1,0,0,1,0,2025,566.2,479.34,228,75 ml
+5.0,RadiantCo,RadiantCo Moisturizer #255,413,"Vitamin C, Niacinamide, Kojic Acid, Centella Asiatica, Zinc",0,1,0,1,0,2022,2249.58,1835.91,487,150 ml
+5.0,VitalBeauty,VitalBeauty Cream #860,426,"Vitamin C, Aloe Vera, Squalane",0,0,1,1,1,2020,838.41,759.42,246,30 ml
+93.04,AquaDerma,AquaDerma Moisturizer #124,185,"Retinol, Niacinamide, Ferulic Acid, Panthenol, Aloe Vera, Hyaluronic Acid, Vitamin C",1,0,0,1,0,2019,438.11,420.19,0,200 ml
+60.11,LuxeSkin,LuxeSkin Moisturizer #439,175,"Retinol, Green Tea, Aloe Vera, Niacinamide, Hyaluronic Acid, Salicylic Acid",1,0,0,1,0,2017,508.41,441.27,72,15 ml
+5.0,HerbAlchemy,HerbAlchemy Cleanser #233,495,"Ferulic Acid, Azelaic Acid, Salicylic Acid, Ceramides, Retinol, Niacinamide, Glycolic Acid",0,0,1,1,1,2023,1361.5,1218.23,524,150 ml
+5.0,PureSkin,PureSkin Toner #594,461,"Panthenol, Retinol, Azelaic Acid, Hyaluronic Acid",0,0,1,1,1,2017,2884.43,3334.56,289,120 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #409,150,"Retinol, Tea Tree, Ferulic Acid, Hyaluronic Acid, Squalane, Kojic Acid",1,0,0,0,0,2023,958.27,1018.02,276,75 ml
+5.0,PureSkin,PureSkin Cleanser #402,168,"Lactic Acid, Vitamin E, Green Tea, Vitamin C, Niacinamide",0,0,1,0,0,2022,2751.64,2468.31,345,30 ml
+5.0,LuxeSkin,LuxeSkin Cleanser #602,373,"Green Tea, Salicylic Acid, Glycolic Acid, Hyaluronic Acid, Centella Asiatica",1,1,0,1,1,2017,1184.04,1025.2,503,30 ml
+5.0,PureSkin,PureSkin Serum #992,45,"Zinc, Kojic Acid, Panthenol, Vitamin C, Centella Asiatica, Niacinamide, Ceramides",1,1,0,0,1,2023,2088.93,2346.05,412,75 ml
+5.0,FreshLeaf,FreshLeaf Essence #429,189,"Centella Asiatica, Salicylic Acid, Niacinamide",1,1,1,1,1,2021,2823.27,2601.23,538,15 ml
+5.0,PureSkin,PureSkin Toner #847,183,"Green Tea, Niacinamide, Tea Tree",0,0,1,1,1,2025,1174.07,1298.62,480,75 ml
+37.9,HerbAlchemy,HerbAlchemy Cream #566,305,"Lactic Acid, Ferulic Acid, Ceramides",0,0,1,0,0,2018,471.95,411.0,397,200 ml
+5.0,VitalBeauty,VitalBeauty Cream #283,359,"Hyaluronic Acid, Green Tea, Peptides, Kojic Acid, Ceramides",1,0,0,0,1,2021,2017.33,1938.08,52,15 ml
+32.76,DermaCare,DermaCare Essence #659,224,"Lactic Acid, Ceramides, Peptides, Kojic Acid, Tea Tree",0,1,0,1,0,2025,657.18,782.72,382,30 ml
+5.0,RadiantCo,RadiantCo Essence #197,82,"Aloe Vera, Glycolic Acid, Azelaic Acid, Centella Asiatica, Lactic Acid, Zinc, Vitamin C",0,0,1,0,0,2022,1141.24,1299.03,622,15 ml
+51.63,VitalBeauty,VitalBeauty Moisturizer #796,322,"Lactic Acid, Tea Tree, Vitamin C",1,1,0,1,1,2018,445.34,390.1,378,30 ml
+89.53,AquaDerma,AquaDerma Essence #212,229,"Niacinamide, Tea Tree, Ceramides, Vitamin E, Green Tea",1,1,0,1,0,2025,318.85,306.54,532,200 ml
+38.99,SilkEssence,SilkEssence Cleanser #939,65,"Centella Asiatica, Ferulic Acid, Ceramides",0,1,1,1,1,2023,634.38,525.41,436,100 ml
+5.0,GlowLabs,GlowLabs Cleanser #996,219,"Lactic Acid, Salicylic Acid, Hyaluronic Acid, Vitamin C, Kojic Acid, Ceramides, Green Tea",1,1,0,1,1,2018,1137.83,1139.36,530,75 ml
+5.0,GlowLabs,GlowLabs Cream #850,58,"Hyaluronic Acid, Ferulic Acid, Vitamin E, Tea Tree, Vitamin C",1,1,1,1,0,2019,1994.71,1748.97,636,150 ml
+5.0,RadiantCo,RadiantCo Serum #672,270,"Centella Asiatica, Panthenol, Azelaic Acid, Zinc, Tea Tree, Squalane",0,1,0,0,1,2018,1321.21,1330.35,136,75 ml
+5.0,AquaDerma,AquaDerma Moisturizer #814,74,"Ferulic Acid, Vitamin C, Lactic Acid",0,1,0,1,0,2021,1776.03,2049.17,709,30 ml
+5.0,FreshLeaf,FreshLeaf Toner #200,45,"Azelaic Acid, Salicylic Acid, Ferulic Acid, Ceramides",0,0,1,1,0,2017,1501.1,1494.53,539,15 ml
+5.0,GlowLabs,GlowLabs Toner #276,184,"Green Tea, Kojic Acid, Panthenol, Hyaluronic Acid, Peptides",0,0,0,1,0,2023,2323.3,2365.76,269,30 ml
+5.0,RadiantCo,RadiantCo Essence #823,63,"Tea Tree, Vitamin C, Ceramides, Kojic Acid, Glycolic Acid",1,0,1,1,0,2020,2613.8,3072.49,781,200 ml
+5.0,SilkEssence,SilkEssence Cream #883,339,"Lactic Acid, Tea Tree, Niacinamide, Peptides",0,0,1,0,1,2021,2207.83,2239.05,166,15 ml
+5.0,FreshLeaf,FreshLeaf Essence #939,149,"Retinol, Green Tea, Azelaic Acid",1,1,0,0,0,2018,1325.29,1387.42,415,30 ml
+5.0,AquaDerma,AquaDerma Essence #406,267,"Vitamin C, Salicylic Acid, Niacinamide",1,1,1,0,0,2020,2791.14,2793.79,636,120 ml
+5.0,AquaDerma,AquaDerma Toner #941,375,"Green Tea, Retinol, Hyaluronic Acid, Squalane",1,0,1,0,0,2025,2375.62,1959.36,203,30 ml
+5.0,RadiantCo,RadiantCo Toner #331,382,"Green Tea, Tea Tree, Aloe Vera, Panthenol, Ferulic Acid, Salicylic Acid, Zinc",1,1,0,0,1,2018,2919.2,3345.49,719,75 ml
+5.0,FreshLeaf,FreshLeaf Cleanser #309,229,"Ferulic Acid, Retinol, Kojic Acid, Zinc, Glycolic Acid",1,0,0,1,0,2022,2176.28,1750.21,613,75 ml
+5.0,HerbAlchemy,HerbAlchemy Cream #287,329,"Salicylic Acid, Squalane, Centella Asiatica, Niacinamide, Green Tea, Vitamin C, Azelaic Acid",0,1,1,1,0,2017,2958.57,2614.31,341,100 ml
+5.0,SilkEssence,SilkEssence Essence #973,409,"Aloe Vera, Glycolic Acid, Squalane, Lactic Acid, Peptides, Hyaluronic Acid",0,1,0,0,0,2023,2192.18,2424.83,529,100 ml
+5.0,DermaCare,DermaCare Cream #406,10,"Lactic Acid, Salicylic Acid, Aloe Vera, Squalane, Zinc, Green Tea",0,0,1,0,0,2018,2304.4,2053.99,370,30 ml
+5.0,GlowLabs,GlowLabs Moisturizer #884,368,"Aloe Vera, Ceramides, Vitamin E, Centella Asiatica, Hyaluronic Acid",0,0,1,0,0,2024,1560.57,1473.0,757,50 ml
+5.0,SilkEssence,SilkEssence Cream #519,195,"Hyaluronic Acid, Tea Tree, Vitamin C",0,1,0,0,0,2020,2231.53,2653.97,360,30 ml
+5.0,VitalBeauty,VitalBeauty Moisturizer #141,297,"Hyaluronic Acid, Zinc, Retinol, Tea Tree, Squalane, Green Tea, Azelaic Acid",1,0,0,1,0,2019,2415.45,1942.52,479,100 ml
+5.0,GlowLabs,GlowLabs Toner #477,108,"Lactic Acid, Ferulic Acid, Peptides, Vitamin C",0,0,1,0,0,2025,1508.39,1647.16,288,75 ml
+5.0,SilkEssence,SilkEssence Toner #208,354,"Ceramides, Retinol, Green Tea, Peptides, Squalane, Centella Asiatica, Ferulic Acid",0,0,1,1,0,2018,1076.28,1092.73,0,100 ml
+5.0,SilkEssence,SilkEssence Cream #808,158,"Aloe Vera, Kojic Acid, Azelaic Acid, Glycolic Acid, Salicylic Acid, Lactic Acid",0,0,1,1,0,2020,943.38,839.38,56,50 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #953,146,"Aloe Vera, Ceramides, Peptides, Tea Tree, Azelaic Acid",1,1,0,0,1,2020,1172.07,1354.45,332,150 ml
+56.25,HerbAlchemy,HerbAlchemy Toner #992,166,"Vitamin C, Panthenol, Ferulic Acid, Green Tea, Retinol, Aloe Vera",0,0,1,0,0,2018,473.06,491.25,235,75 ml
+5.0,AquaDerma,AquaDerma Moisturizer #456,498,"Ceramides, Salicylic Acid, Aloe Vera, Tea Tree, Kojic Acid",0,0,0,1,1,2019,1499.87,1381.85,222,200 ml
+5.0,RadiantCo,RadiantCo Essence #423,302,"Ceramides, Green Tea, Glycolic Acid, Aloe Vera, Panthenol, Squalane, Ferulic Acid",0,1,1,1,1,2023,2965.89,2639.84,616,200 ml
+5.0,FreshLeaf,FreshLeaf Serum #156,40,"Lactic Acid, Tea Tree, Niacinamide, Salicylic Acid, Azelaic Acid, Zinc, Squalane",1,0,1,0,0,2023,1104.48,1084.63,299,120 ml
+5.0,AquaDerma,AquaDerma Cream #741,214,"Panthenol, Green Tea, Vitamin C, Tea Tree, Peptides, Aloe Vera",0,0,0,1,0,2022,1879.59,1870.98,812,200 ml
+5.0,VitalBeauty,VitalBeauty Toner #280,231,"Ferulic Acid, Vitamin E, Tea Tree, Retinol, Niacinamide, Vitamin C, Lactic Acid",1,0,1,0,0,2020,2066.4,2478.19,52,30 ml
+5.0,SilkEssence,SilkEssence Cleanser #210,338,"Peptides, Azelaic Acid, Vitamin E, Lactic Acid, Ceramides",1,0,1,1,0,2020,1718.36,1420.09,386,30 ml
+5.0,VitalBeauty,VitalBeauty Cream #317,189,"Ferulic Acid, Panthenol, Peptides, Hyaluronic Acid, Kojic Acid, Squalane, Glycolic Acid",1,0,0,1,1,2024,1504.6,1607.92,160,120 ml
+10.26,VitalBeauty,VitalBeauty Toner #363,58,"Vitamin C, Vitamin E, Hyaluronic Acid, Lactic Acid",1,0,0,1,0,2019,1003.09,1138.87,596,30 ml
+5.0,HerbAlchemy,HerbAlchemy Moisturizer #775,361,"Lactic Acid, Panthenol, Zinc, Azelaic Acid, Vitamin E",1,1,1,0,1,2020,2029.21,1878.37,161,120 ml
+5.0,HerbAlchemy,HerbAlchemy Cleanser #315,470,"Ceramides, Ferulic Acid, Green Tea, Tea Tree, Hyaluronic Acid, Lactic Acid",0,1,1,0,0,2018,1096.01,1032.24,83,50 ml
+5.0,HerbAlchemy,HerbAlchemy Serum #637,161,"Centella Asiatica, Aloe Vera, Panthenol, Lactic Acid, Vitamin E, Salicylic Acid, Vitamin C",1,0,0,0,0,2020,2568.05,2614.26,369,30 ml
+11.04,PureSkin,PureSkin Serum #633,66,"Vitamin E, Lactic Acid, Panthenol, Hyaluronic Acid, Ferulic Acid, Aloe Vera, Green Tea",1,1,1,0,1,2019,903.75,1032.85,357,100 ml
+5.0,HerbAlchemy,HerbAlchemy Cream #858,12,"Glycolic Acid, Vitamin C, Green Tea, Salicylic Acid, Azelaic Acid",1,1,0,1,0,2020,1992.23,1710.21,292,120 ml
+5.0,DermaCare,DermaCare Cleanser #725,62,"Vitamin C, Vitamin E, Green Tea, Kojic Acid",1,1,0,0,0,2019,850.14,768.75,359,50 ml
+5.0,SilkEssence,SilkEssence Serum #790,141,"Lactic Acid, Retinol, Aloe Vera, Salicylic Acid, Green Tea, Niacinamide",0,0,0,0,0,2024,1466.58,1640.45,585,15 ml
+5.0,SilkEssence,SilkEssence Moisturizer #622,359,"Tea Tree, Lactic Acid, Squalane, Ferulic Acid",0,1,0,0,0,2019,1698.64,1363.98,730,50 ml
+5.0,VitalBeauty,VitalBeauty Cleanser #708,367,"Aloe Vera, Azelaic Acid, Retinol, Hyaluronic Acid",1,0,1,0,0,2022,1085.7,1245.93,716,75 ml
+27.91,FreshLeaf,FreshLeaf Serum #858,446,"Azelaic Acid, Retinol, Tea Tree, Peptides, Zinc, Ceramides, Niacinamide",0,0,0,1,1,2018,638.12,608.02,665,50 ml
+72.77,DermaCare,DermaCare Moisturizer #714,329,"Squalane, Panthenol, Salicylic Acid, Vitamin E, Kojic Acid, Glycolic Acid",1,1,1,0,0,2025,353.06,406.64,383,30 ml
+5.0,LuxeSkin,LuxeSkin Moisturizer #265,31,"Retinol, Aloe Vera, Kojic Acid, Panthenol, Centella Asiatica",0,0,0,0,1,2024,1221.97,1082.96,290,120 ml
+5.0,AquaDerma,AquaDerma Cream #168,393,"Retinol, Peptides, Centella Asiatica, Squalane, Salicylic Acid, Panthenol, Green Tea",1,0,1,0,0,2022,2101.8,1787.02,255,15 ml
+5.0,RadiantCo,RadiantCo Cleanser #836,1,"Vitamin E, Peptides, Squalane, Retinol, Ferulic Acid",1,0,1,0,0,2018,1003.82,922.27,422,200 ml
+5.0,RadiantCo,RadiantCo Moisturizer #570,384,"Panthenol, Green Tea, Vitamin C, Aloe Vera",0,0,0,1,0,2017,2499.49,2935.56,529,120 ml
+64.95,SilkEssence,SilkEssence Cream #886,181,"Lactic Acid, Azelaic Acid, Ferulic Acid, Aloe Vera, Retinol, Squalane, Ceramides",1,0,1,0,0,2017,394.93,366.99,829,75 ml
+18.15,DermaCare,DermaCare Serum #120,178,"Squalane, Niacinamide, Glycolic Acid, Green Tea, Zinc",1,1,1,1,0,2025,835.13,960.2,664,200 ml
+68.79,FreshLeaf,FreshLeaf Serum #331,420,"Squalane, Ferulic Acid, Niacinamide, Glycolic Acid",0,1,1,1,0,2023,610.92,632.46,185,100 ml
+52.77,PureSkin,PureSkin Cleanser #463,130,"Niacinamide, Ferulic Acid, Lactic Acid, Azelaic Acid, Green Tea, Tea Tree",0,0,1,0,1,2019,435.87,359.67,574,50 ml
+5.0,AquaDerma,AquaDerma Essence #799,372,"Salicylic Acid, Squalane, Peptides, Lactic Acid, Niacinamide, Glycolic Acid",0,1,1,0,0,2020,1843.53,1719.4,412,200 ml
+5.0,HerbAlchemy,HerbAlchemy Cream #255,142,"Retinol, Peptides, Zinc, Tea Tree, Niacinamide, Vitamin C",0,1,0,1,1,2019,2371.65,2776.41,2,75 ml
+5.0,LuxeSkin,LuxeSkin Moisturizer #217,237,"Aloe Vera, Squalane, Zinc, Vitamin C, Salicylic Acid, Kojic Acid, Centella Asiatica",0,1,1,0,0,2021,1796.07,1562.22,612,200 ml
+5.0,LuxeSkin,LuxeSkin Cleanser #570,263,"Centella Asiatica, Ceramides, Panthenol, Zinc, Niacinamide, Vitamin E, Salicylic Acid",0,0,0,0,0,2021,2117.4,2533.05,385,120 ml
+5.0,DermaCare,DermaCare Essence #204,466,"Glycolic Acid, Green Tea, Vitamin C, Retinol, Lactic Acid",0,0,1,0,1,2019,1673.99,1381.0,198,200 ml
+5.0,VitalBeauty,VitalBeauty Serum #993,264,"Panthenol, Niacinamide, Vitamin E",1,0,1,0,0,2021,1315.71,1245.9,675,15 ml
+80.53,GlowLabs,GlowLabs Cream #407,374,"Glycolic Acid, Hyaluronic Acid, Panthenol, Aloe Vera, Retinol, Centella Asiatica, Kojic Acid",0,1,0,1,1,2017,401.43,436.3,542,30 ml
+25.4,HerbAlchemy,HerbAlchemy Serum #155,118,"Peptides, Tea Tree, Panthenol, Azelaic Acid, Kojic Acid, Ferulic Acid",1,0,0,1,1,2023,864.46,984.96,418,150 ml
+5.0,PureSkin,PureSkin Toner #754,223,"Zinc, Retinol, Salicylic Acid",1,1,1,0,1,2023,1055.37,1082.79,365,50 ml
+5.0,GlowLabs,GlowLabs Cream #436,298,"Salicylic Acid, Ferulic Acid, Tea Tree, Kojic Acid, Ceramides, Vitamin C",0,0,1,0,0,2025,2285.18,2556.97,510,75 ml
+5.0,DermaCare,DermaCare Moisturizer #329,182,"Ferulic Acid, Centella Asiatica, Vitamin C",1,0,0,0,0,2024,2251.67,1830.59,591,50 ml
+5.0,AquaDerma,AquaDerma Serum #898,123,"Zinc, Centella Asiatica, Ceramides, Niacinamide, Panthenol, Retinol",1,0,1,1,0,2017,2369.15,2518.83,496,50 ml
+5.0,RadiantCo,RadiantCo Cream #786,290,"Tea Tree, Niacinamide, Glycolic Acid, Retinol, Peptides, Azelaic Acid",0,0,0,1,0,2017,2908.26,2478.57,348,150 ml
+5.0,FreshLeaf,FreshLeaf Serum #704,94,"Peptides, Salicylic Acid, Ferulic Acid",1,0,1,1,1,2018,909.29,804.47,285,100 ml
+5.0,VitalBeauty,VitalBeauty Serum #504,428,"Green Tea, Retinol, Squalane, Centella Asiatica, Peptides, Vitamin C",1,1,1,1,0,2023,2944.01,3175.25,170,30 ml
+5.0,GlowLabs,GlowLabs Serum #432,357,"Centella Asiatica, Azelaic Acid, Ferulic Acid, Hyaluronic Acid, Vitamin E, Lactic Acid",0,0,1,1,0,2025,2318.29,2364.43,148,15 ml
+5.0,VitalBeauty,VitalBeauty Cream #243,238,"Retinol, Aloe Vera, Glycolic Acid, Tea Tree, Ferulic Acid, Panthenol",1,1,0,0,1,2017,1505.16,1535.68,0,30 ml
+5.0,AquaDerma,AquaDerma Toner #315,460,"Glycolic Acid, Retinol, Lactic Acid, Squalane, Aloe Vera",1,0,0,0,1,2023,1412.45,1208.15,461,30 ml
+5.0,LuxeSkin,LuxeSkin Serum #227,287,"Green Tea, Ceramides, Ferulic Acid, Centella Asiatica, Panthenol, Kojic Acid, Niacinamide",0,0,0,1,0,2023,1165.53,995.35,522,15 ml
+5.0,DermaCare,DermaCare Moisturizer #312,148,"Squalane, Vitamin C, Ferulic Acid, Tea Tree, Hyaluronic Acid, Salicylic Acid, Peptides",1,1,0,0,0,2022,1306.17,1228.7,244,50 ml
+22.22,FreshLeaf,FreshLeaf Cream #815,431,"Vitamin C, Aloe Vera, Lactic Acid, Ceramides",1,1,1,0,0,2022,889.34,757.88,197,200 ml
+5.0,VitalBeauty,VitalBeauty Serum #470,37,"Zinc, Vitamin C, Salicylic Acid, Ferulic Acid, Glycolic Acid",0,0,1,0,0,2019,2626.98,2602.93,78,120 ml
+5.0,RadiantCo,RadiantCo Toner #380,475,"Squalane, Zinc, Azelaic Acid",1,0,1,1,0,2021,1524.22,1822.53,368,150 ml
+5.0,VitalBeauty,VitalBeauty Serum #882,388,"Zinc, Aloe Vera, Vitamin C, Kojic Acid, Azelaic Acid, Vitamin E",0,1,0,0,0,2019,1745.62,1946.99,450,30 ml
+5.0,VitalBeauty,VitalBeauty Cream #641,479,"Vitamin E, Glycolic Acid, Panthenol",1,0,1,0,0,2017,1393.5,1634.05,404,200 ml
+5.0,FreshLeaf,FreshLeaf Cream #424,114,"Panthenol, Glycolic Acid, Vitamin E, Green Tea, Vitamin C",0,0,0,0,1,2017,2162.52,2251.14,404,200 ml
+5.0,RadiantCo,RadiantCo Cleanser #227,199,"Salicylic Acid, Vitamin E, Panthenol, Lactic Acid",0,0,0,1,0,2017,855.9,794.85,536,50 ml
+5.0,AquaDerma,AquaDerma Toner #656,401,"Ferulic Acid, Green Tea, Ceramides, Lactic Acid, Centella Asiatica",1,1,1,1,0,2020,2465.17,2811.76,0,100 ml
+58.9,SilkEssence,SilkEssence Cleanser #152,175,"Squalane, Hyaluronic Acid, Glycolic Acid, Niacinamide, Zinc",1,1,1,0,0,2019,444.34,434.69,418,30 ml
+5.0,FreshLeaf,FreshLeaf Cream #816,58,"Peptides, Glycolic Acid, Centella Asiatica",0,0,0,0,0,2018,1105.01,939.9,317,120 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #845,46,"Panthenol, Vitamin C, Salicylic Acid",0,1,0,1,0,2018,2761.26,2590.74,315,50 ml
+5.0,GlowLabs,GlowLabs Essence #682,83,"Salicylic Acid, Kojic Acid, Zinc",0,0,1,1,1,2019,2440.19,2541.51,284,120 ml
+5.0,SilkEssence,SilkEssence Serum #763,420,"Glycolic Acid, Azelaic Acid, Salicylic Acid, Vitamin E, Vitamin C",1,0,1,1,1,2017,1615.12,1859.49,554,150 ml
+61.3,RadiantCo,RadiantCo Cream #705,434,"Retinol, Lactic Acid, Ceramides",0,0,1,0,0,2017,457.34,534.39,438,150 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #818,269,"Squalane, Ceramides, Vitamin E, Vitamin C, Panthenol, Green Tea",1,1,0,1,0,2023,1956.18,1769.7,497,150 ml
+5.0,VitalBeauty,VitalBeauty Cleanser #853,299,"Aloe Vera, Lactic Acid, Niacinamide, Ferulic Acid, Azelaic Acid, Hyaluronic Acid, Vitamin C",0,0,0,1,1,2024,2112.52,1827.06,743,15 ml
+5.0,RadiantCo,RadiantCo Serum #368,186,"Azelaic Acid, Green Tea, Tea Tree, Glycolic Acid, Kojic Acid",1,0,1,0,1,2022,1409.52,1482.37,614,50 ml
+5.0,VitalBeauty,VitalBeauty Cleanser #809,78,"Glycolic Acid, Lactic Acid, Tea Tree, Vitamin C, Salicylic Acid, Ceramides",0,1,1,0,0,2024,1811.7,1801.85,136,150 ml
+5.0,DermaCare,DermaCare Toner #908,165,"Centella Asiatica, Aloe Vera, Zinc, Hyaluronic Acid, Retinol",1,1,0,1,1,2021,2229.7,2620.08,291,100 ml
+5.0,FreshLeaf,FreshLeaf Cream #959,280,"Ceramides, Azelaic Acid, Squalane, Centella Asiatica, Salicylic Acid, Kojic Acid, Zinc",1,1,0,1,1,2023,1919.69,2069.74,952,15 ml
+5.0,LuxeSkin,LuxeSkin Toner #256,249,"Squalane, Centella Asiatica, Glycolic Acid",0,0,1,0,0,2020,1609.12,1515.79,427,30 ml
+20.81,HerbAlchemy,HerbAlchemy Moisturizer #659,202,"Hyaluronic Acid, Vitamin C, Retinol, Ferulic Acid",1,0,1,0,0,2017,733.93,874.33,390,100 ml
+5.0,PureSkin,PureSkin Moisturizer #940,440,"Squalane, Glycolic Acid, Vitamin E",1,0,0,1,1,2018,1495.39,1763.91,441,15 ml
+5.0,DermaCare,DermaCare Cleanser #313,74,"Vitamin E, Salicylic Acid, Hyaluronic Acid, Ferulic Acid, Kojic Acid, Azelaic Acid, Niacinamide",0,0,0,0,0,2021,2207.93,2597.1,343,75 ml
+5.0,VitalBeauty,VitalBeauty Moisturizer #988,228,"Azelaic Acid, Ferulic Acid, Peptides, Glycolic Acid, Vitamin C",1,0,0,0,0,2024,1723.74,1656.71,237,100 ml
+5.0,AquaDerma,AquaDerma Cream #949,61,"Squalane, Zinc, Retinol, Tea Tree",1,0,0,0,0,2020,1638.37,1528.75,10,15 ml
+5.0,VitalBeauty,VitalBeauty Cleanser #632,52,"Glycolic Acid, Hyaluronic Acid, Green Tea, Salicylic Acid",1,1,0,0,0,2017,2721.22,2406.32,250,100 ml
+5.0,FreshLeaf,FreshLeaf Moisturizer #487,241,"Vitamin E, Centella Asiatica, Squalane, Panthenol",0,1,1,0,1,2022,1291.65,1505.45,121,100 ml
+5.0,AquaDerma,AquaDerma Serum #495,55,"Ferulic Acid, Aloe Vera, Azelaic Acid, Green Tea, Vitamin C",0,0,0,0,1,2017,2495.5,2952.51,485,150 ml
+5.0,PureSkin,PureSkin Essence #874,97,"Vitamin C, Centella Asiatica, Ferulic Acid, Zinc, Peptides, Aloe Vera, Glycolic Acid",1,1,0,0,0,2020,1783.02,1960.16,266,30 ml
+5.0,RadiantCo,RadiantCo Moisturizer #790,16,"Centella Asiatica, Peptides, Retinol, Squalane",0,1,1,0,1,2019,1895.47,2266.39,256,120 ml
+5.0,SilkEssence,SilkEssence Cleanser #186,307,"Hyaluronic Acid, Squalane, Centella Asiatica, Glycolic Acid",1,1,0,1,0,2019,2868.77,3009.13,193,200 ml
+65.01,SilkEssence,SilkEssence Cleanser #959,125,"Glycolic Acid, Peptides, Green Tea, Retinol, Salicylic Acid",1,1,1,0,1,2024,331.81,397.82,587,30 ml
+5.0,PureSkin,PureSkin Essence #194,33,"Vitamin E, Hyaluronic Acid, Zinc, Niacinamide",1,0,1,0,1,2017,1686.27,1787.86,370,30 ml
+23.07,HerbAlchemy,HerbAlchemy Cleanser #711,173,"Retinol, Squalane, Peptides",1,0,0,1,1,2018,698.12,578.95,517,15 ml
+66.64,SilkEssence,SilkEssence Essence #194,125,"Niacinamide, Retinol, Peptides",1,0,1,1,1,2017,444.27,522.03,864,200 ml
+5.0,DermaCare,DermaCare Essence #641,359,"Hyaluronic Acid, Ceramides, Azelaic Acid, Glycolic Acid",1,0,0,1,1,2023,1259.28,1032.19,411,75 ml
+5.0,DermaCare,DermaCare Serum #152,77,"Vitamin E, Tea Tree, Kojic Acid, Retinol, Zinc, Lactic Acid",0,1,0,1,0,2024,1339.94,1255.02,435,30 ml
+5.0,DermaCare,DermaCare Toner #171,270,"Panthenol, Zinc, Vitamin C, Salicylic Acid, Glycolic Acid, Vitamin E",1,0,1,1,0,2018,830.39,868.21,359,75 ml
+5.0,RadiantCo,RadiantCo Serum #533,288,"Kojic Acid, Tea Tree, Retinol, Hyaluronic Acid, Vitamin E",0,1,0,1,0,2019,2601.56,2601.87,206,100 ml
+5.0,GlowLabs,GlowLabs Toner #333,3,"Zinc, Kojic Acid, Azelaic Acid, Peptides, Retinol",1,1,0,0,0,2017,1960.75,1945.99,0,50 ml
+5.0,PureSkin,PureSkin Serum #544,235,"Aloe Vera, Vitamin E, Zinc, Green Tea, Azelaic Acid",0,0,1,1,0,2025,1834.46,1790.07,387,150 ml
+5.0,DermaCare,DermaCare Cream #243,146,"Zinc, Salicylic Acid, Panthenol, Green Tea, Niacinamide, Kojic Acid, Azelaic Acid",0,0,0,1,0,2018,1233.74,1163.58,417,120 ml
+5.0,PureSkin,PureSkin Toner #103,244,"Ferulic Acid, Green Tea, Azelaic Acid, Peptides",1,0,0,0,0,2019,1026.62,1151.1,458,150 ml
+5.0,LuxeSkin,LuxeSkin Cream #238,195,"Hyaluronic Acid, Kojic Acid, Ceramides",0,1,1,1,0,2020,2376.98,2468.94,154,150 ml
+24.53,DermaCare,DermaCare Essence #128,445,"Salicylic Acid, Azelaic Acid, Aloe Vera, Squalane",1,1,1,1,1,2023,705.84,575.57,327,75 ml
+5.0,HerbAlchemy,HerbAlchemy Toner #739,93,"Zinc, Retinol, Lactic Acid, Vitamin E, Salicylic Acid, Squalane",0,0,0,0,1,2022,2081.36,1779.13,513,50 ml
+5.0,PureSkin,PureSkin Moisturizer #293,482,"Salicylic Acid, Green Tea, Vitamin C, Squalane, Hyaluronic Acid",0,1,1,0,0,2023,1111.32,1246.13,587,30 ml
+5.0,FreshLeaf,FreshLeaf Cleanser #515,148,"Aloe Vera, Squalane, Centella Asiatica, Peptides",0,0,1,0,1,2017,1533.73,1805.0,554,150 ml
+5.0,DermaCare,DermaCare Serum #555,76,"Panthenol, Lactic Acid, Azelaic Acid, Hyaluronic Acid, Peptides",1,0,0,0,1,2020,1840.79,1793.37,714,100 ml
+41.36,HerbAlchemy,HerbAlchemy Serum #797,354,"Ceramides, Lactic Acid, Green Tea, Salicylic Acid, Vitamin E, Vitamin C",0,1,1,0,0,2022,663.12,615.43,364,75 ml
+5.0,GlowLabs,GlowLabs Toner #846,474,"Niacinamide, Squalane, Lactic Acid, Salicylic Acid",1,0,0,0,1,2025,953.9,828.63,33,100 ml
+5.0,VitalBeauty,VitalBeauty Cleanser #138,105,"Vitamin E, Glycolic Acid, Squalane, Peptides, Niacinamide, Lactic Acid",0,0,1,1,0,2017,2213.44,1872.07,602,150 ml
+5.0,RadiantCo,RadiantCo Cleanser #918,434,"Green Tea, Ferulic Acid, Tea Tree, Kojic Acid, Zinc, Glycolic Acid, Niacinamide",0,0,1,0,0,2020,2057.34,1809.55,547,15 ml
+76.8,AquaDerma,AquaDerma Serum #107,481,"Vitamin C, Zinc, Retinol, Tea Tree, Ferulic Acid",0,1,1,1,0,2022,307.67,360.7,355,30 ml
+5.0,GlowLabs,GlowLabs Serum #418,217,"Tea Tree, Salicylic Acid, Squalane, Vitamin E",1,0,0,0,0,2025,1270.77,1080.56,540,150 ml
+5.0,LuxeSkin,LuxeSkin Essence #682,121,"Aloe Vera, Azelaic Acid, Ferulic Acid, Centella Asiatica, Peptides, Glycolic Acid, Tea Tree",1,1,1,0,0,2017,2989.44,2515.17,354,200 ml
+5.0,VitalBeauty,VitalBeauty Cream #258,59,"Lactic Acid, Aloe Vera, Niacinamide, Vitamin E",1,0,0,0,0,2018,1206.0,1435.64,326,30 ml
+5.0,DermaCare,DermaCare Cleanser #736,204,"Ferulic Acid, Tea Tree, Green Tea, Niacinamide, Glycolic Acid, Squalane, Salicylic Acid",0,0,0,0,0,2022,782.3,731.53,456,30 ml
+5.0,PureSkin,PureSkin Moisturizer #752,314,"Hyaluronic Acid, Niacinamide, Kojic Acid, Salicylic Acid",1,1,1,0,1,2020,2840.61,2825.12,695,50 ml
+5.0,HerbAlchemy,HerbAlchemy Moisturizer #472,417,"Ferulic Acid, Zinc, Kojic Acid, Lactic Acid, Azelaic Acid, Squalane",0,1,0,0,0,2021,2200.57,2333.31,258,100 ml
+5.0,SilkEssence,SilkEssence Cream #796,207,"Salicylic Acid, Centella Asiatica, Tea Tree, Niacinamide",0,1,0,1,0,2023,2370.1,2815.26,255,200 ml
+27.57,SilkEssence,SilkEssence Cream #779,221,"Aloe Vera, Panthenol, Tea Tree, Vitamin E, Niacinamide, Vitamin C, Kojic Acid",0,0,0,0,1,2025,704.63,724.87,235,150 ml
+5.0,AquaDerma,AquaDerma Cleanser #285,484,"Hyaluronic Acid, Lactic Acid, Glycolic Acid, Vitamin C, Centella Asiatica",1,0,1,0,0,2017,1825.7,2087.63,451,150 ml
+33.92,LuxeSkin,LuxeSkin Serum #482,243,"Hyaluronic Acid, Aloe Vera, Retinol, Panthenol, Centella Asiatica, Ceramides, Kojic Acid",1,1,0,0,0,2020,761.98,875.74,300,15 ml
+5.0,FreshLeaf,FreshLeaf Essence #402,29,"Vitamin C, Green Tea, Niacinamide, Peptides, Kojic Acid, Lactic Acid, Hyaluronic Acid",1,1,1,0,0,2024,1800.17,1562.65,254,150 ml
+5.0,AquaDerma,AquaDerma Moisturizer #345,221,"Zinc, Niacinamide, Kojic Acid, Azelaic Acid, Panthenol",0,0,1,0,0,2020,1357.52,1423.72,111,100 ml
+5.0,RadiantCo,RadiantCo Moisturizer #530,92,"Kojic Acid, Zinc, Vitamin C, Azelaic Acid, Tea Tree, Peptides, Lactic Acid",0,1,0,0,1,2020,2384.49,2697.53,562,50 ml
+5.0,HerbAlchemy,HerbAlchemy Essence #359,197,"Vitamin E, Lactic Acid, Glycolic Acid, Niacinamide, Squalane, Panthenol, Peptides",0,0,0,0,0,2017,1569.87,1804.46,415,150 ml
+5.0,DermaCare,DermaCare Cleanser #511,259,"Kojic Acid, Squalane, Centella Asiatica, Retinol, Vitamin E, Ferulic Acid",1,0,0,0,0,2023,2759.74,3304.14,350,200 ml
+5.0,AquaDerma,AquaDerma Toner #509,27,"Vitamin E, Salicylic Acid, Kojic Acid, Ceramides, Glycolic Acid, Zinc, Peptides",1,1,1,1,1,2024,1447.51,1317.49,452,30 ml
+12.59,LuxeSkin,LuxeSkin Essence #915,199,"Niacinamide, Salicylic Acid, Peptides",0,1,1,1,0,2023,981.0,1102.93,100,150 ml
+5.0,HerbAlchemy,HerbAlchemy Moisturizer #630,156,"Peptides, Squalane, Vitamin E",1,0,0,0,0,2023,1891.57,1869.76,548,30 ml
